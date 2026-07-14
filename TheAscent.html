@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Ascent – Ücretsiz İndir</title>
+    <meta name="description" content="The Ascent oyununu ücretsiz indir. Siberpunk aksiyon RPG." />
+    <link rel="canonical" href="https://kullaniciadin.github.io/theascent/" />
+    
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            background: #0b0b0f;
+            color: #e0e0e0;
+            font-family: 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            background-image: radial-gradient(circle at 30% 20%, #1a1a2e, #0b0b0f 80%);
+        }
+        .container {
+            max-width: 820px;
+            width: 100%;
+            background: rgba(16,16,28,0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid #2a2a4a;
+            border-radius: 48px;
+            padding: 3rem 2.5rem;
+            text-align: center;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.9);
+        }
+        h1 {
+            font-size: 4.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #f0e6ff, #b388ff, #7c4dff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 50px #7c4dff44;
+            margin-bottom: 0.25rem;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            color: #8888aa;
+            letter-spacing: 8px;
+            border-top: 1px solid #2a2a4a;
+            border-bottom: 1px solid #2a2a4a;
+            padding: 0.6rem 0;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+        .banner {
+            background: #12121f;
+            border-radius: 28px;
+            padding: 1.8rem;
+            margin: 1.8rem 0;
+            border: 1px dashed #4a4a7a;
+            color: #b0b0d0;
+        }
+        .banner span { color: #b388ff; font-weight: 700; }
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(145deg, #7c4dff, #651fff);
+            color: #fff;
+            font-size: 2.2rem;
+            font-weight: 700;
+            padding: 1.2rem 3.8rem;
+            border-radius: 80px;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            box-shadow: 0 8px 0 #3a1a6a, 0 15px 40px #7c4dff55;
+            transition: 0.12s ease;
+            border: 1px solid #b388ff88;
+            margin: 1rem 0;
+            cursor: pointer;
+        }
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 0 #3a1a6a, 0 25px 50px #7c4dff99;
+        }
+        .download-btn:active {
+            transform: translateY(6px);
+            box-shadow: 0 2px 0 #3a1a6a;
+        }
+        .counter {
+            margin-top: 1.2rem;
+            font-size: 0.95rem;
+            color: #6a6a8a;
+        }
+        .counter strong { color: #b388ff; font-size: 1.3rem; }
+        .footer {
+            margin-top: 2.8rem;
+            font-size: 0.8rem;
+            color: #4a4a6a;
+            border-top: 1px solid #1e1e32;
+            padding-top: 1.8rem;
+        }
+        @media (max-width: 640px) {
+            .container { padding: 2rem 1.2rem; }
+            h1 { font-size: 2.8rem; }
+            .download-btn { font-size: 1.6rem; padding: 1rem 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>THE ASCENT</h1>
+        <div class="subtitle">⚡ SİBERPUNK RPG ⚡</div>
+        <div class="banner">
+            <span>✦</span> Distopik gelecek seni bekliyor. <span>✦</span><br />
+            Yüksek gerilim, neon ışıklar, acımasız savaş.<br />
+            <span style="font-size:0.9rem;">Tam sürüm – %100 ücretsiz</span>
+        </div>
+        <a href="#" class="download-btn" id="downloadBtn">⬇ İNDİR</a>
+        <div class="counter">🔽 <strong id="counter">1.247</strong> kez indirildi</div>
+        <div class="footer">
+            The Ascent © 2026 – Tüm hakları CAT’a aittir.<br />
+            <span style="color:#3a3a5a;">kullaniciadin.github.io/theascent/</span>
+        </div>
+    </div>
+    <script>
+        document.getElementById('downloadBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('🎮 İndirme başlıyor! (Buraya dosya yolunu ekleyeceksin)');
+            let counter = document.getElementById('counter');
+            let current = parseInt(counter.innerText.replace(/\./g, ''));
+            current += 1;
+            counter.innerText = current.toLocaleString('tr-TR');
+        });
+    </script>
+</body>
+</html>
